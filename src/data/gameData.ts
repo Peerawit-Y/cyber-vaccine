@@ -1,21 +1,23 @@
 import type { ArmorTierId, ArmorVisuals, BossData, IntroDialogueLine, StageData } from '../types/game';
 
+const asset = (path: string) => `${import.meta.env.BASE_URL}assets/${path}`;
+
 export const ASSETS = {
   backgrounds: {
-    title: '/assets/backgrounds/title.png',
-    stage1: '/assets/backgrounds/question_1.png',
-    stage2: '/assets/backgrounds/question_2.png',
-    stage3: '/assets/backgrounds/question_3.png',
-    stage4: '/assets/backgrounds/question_4.png',
-    missionComplete: '/assets/backgrounds/mission_complete.png'
+    title: asset('backgrounds/title.png'),
+    stage1: asset('backgrounds/question_1.png'),
+    stage2: asset('backgrounds/question_2.png'),
+    stage3: asset('backgrounds/question_3.png'),
+    stage4: asset('backgrounds/question_4.png'),
+    missionComplete: asset('backgrounds/mission_complete.png')
   },
   frames: {
-    question: '/assets/frames/question.png',
-    answer: '/assets/frames/answer.png',
-    answerCorrect: '/assets/frames/answer_correct.png',
-    answerWrong: '/assets/frames/answer_wrong.png',
-    popupCorrect: '/assets/frames/popup_correct.png',
-    popupWrong: '/assets/frames/popup_wrong.png'
+    question: asset('frames/question.png'),
+    answer: asset('frames/answer.png'),
+    answerCorrect: asset('frames/answer_correct.png'),
+    answerWrong: asset('frames/answer_wrong.png'),
+    popupCorrect: asset('frames/popup_correct.png'),
+    popupWrong: asset('frames/popup_wrong.png')
   }
 } as const;
 
@@ -24,62 +26,62 @@ export const ARMOR_VISUALS: Record<ArmorTierId, ArmorVisuals> = {
     id: 'starter',
     name: 'ชุดนักรบไซเบอร์เริ่มต้น',
     accent: '#38BDF8',
-    boyIdle: '/assets/boy/actions/sword_front.png',
-    girlIdle: '/assets/girl/actions/sword_front.png',
-    boyCheer: '/assets/boy/poses/attack.png',
-    girlCheer: '/assets/girl/poses/attack.png',
-    boyFall: '/assets/boy/poses/fall.png',
-    girlFall: '/assets/girl/poses/fall.png'
+    boyIdle: asset('boy/actions/sword_front.png'),
+    girlIdle: asset('girl/actions/sword_front.png'),
+    boyCheer: asset('boy/poses/attack.png'),
+    girlCheer: asset('girl/poses/attack.png'),
+    boyFall: asset('boy/poses/fall.png'),
+    girlFall: asset('girl/poses/fall.png')
   },
   blue: {
     id: 'blue',
     name: 'เกราะวัคซีนไซเบอร์สีน้ำเงิน',
     accent: '#38BDF8',
-    boyIdle: '/assets/armor_blue/boy_cheer.png',
-    girlIdle: '/assets/armor_blue/girl_cheer.png',
-    boyCheer: '/assets/armor_blue/boy_cheer.png',
-    girlCheer: '/assets/armor_blue/girl_cheer.png',
-    boyFall: '/assets/boy/poses/fall.png',
-    girlFall: '/assets/girl/poses/fall.png',
+    boyIdle: asset('armor_blue/boy_cheer.png'),
+    girlIdle: asset('armor_blue/girl_cheer.png'),
+    boyCheer: asset('armor_blue/boy_cheer.png'),
+    girlCheer: asset('armor_blue/girl_cheer.png'),
+    boyFall: asset('boy/poses/fall.png'),
+    girlFall: asset('girl/poses/fall.png'),
     items: {
-      armor: '/assets/armor_blue/armor_front.png',
-      shield: '/assets/armor_blue/shield.png',
-      dagger: '/assets/armor_blue/dagger_1.png',
-      boot: '/assets/armor_blue/boot_1.png'
+      armor: asset('armor_blue/armor_front.png'),
+      shield: asset('armor_blue/shield.png'),
+      dagger: asset('armor_blue/dagger_1.png'),
+      boot: asset('armor_blue/boot_1.png')
     }
   },
   silver: {
     id: 'silver',
     name: 'เกราะวัคซีนไซเบอร์สีเงิน',
     accent: '#CBD5E1',
-    boyIdle: '/assets/armor_silver/boy_cheer.png',
-    girlIdle: '/assets/armor_silver/girl_cheer.png',
-    boyCheer: '/assets/armor_silver/boy_cheer.png',
-    girlCheer: '/assets/armor_silver/girl_cheer.png',
-    boyFall: '/assets/boy/poses/fall.png',
-    girlFall: '/assets/girl/poses/fall.png',
+    boyIdle: asset('armor_silver/boy_cheer.png'),
+    girlIdle: asset('armor_silver/girl_cheer.png'),
+    boyCheer: asset('armor_silver/boy_cheer.png'),
+    girlCheer: asset('armor_silver/girl_cheer.png'),
+    boyFall: asset('boy/poses/fall.png'),
+    girlFall: asset('girl/poses/fall.png'),
     items: {
-      armor: '/assets/armor_silver/armor_front.png',
-      shield: '/assets/armor_silver/shield.png',
-      dagger: '/assets/armor_silver/dagger_1.png',
-      boot: '/assets/armor_silver/boot_1.png'
+      armor: asset('armor_silver/armor_front.png'),
+      shield: asset('armor_silver/shield.png'),
+      dagger: asset('armor_silver/dagger_1.png'),
+      boot: asset('armor_silver/boot_1.png')
     }
   },
   gold: {
     id: 'gold',
     name: 'เกราะวัคซีนไซเบอร์สีทอง',
     accent: '#FBBF24',
-    boyIdle: '/assets/armor_gold/boy_cheer.png',
-    girlIdle: '/assets/armor_gold/girl_cheer.png',
-    boyCheer: '/assets/armor_gold/boy_cheer.png',
-    girlCheer: '/assets/armor_gold/girl_cheer.png',
-    boyFall: '/assets/boy/poses/fall.png',
-    girlFall: '/assets/girl/poses/fall.png',
+    boyIdle: asset('armor_gold/boy_cheer.png'),
+    girlIdle: asset('armor_gold/girl_cheer.png'),
+    boyCheer: asset('armor_gold/boy_cheer.png'),
+    girlCheer: asset('armor_gold/girl_cheer.png'),
+    boyFall: asset('boy/poses/fall.png'),
+    girlFall: asset('girl/poses/fall.png'),
     items: {
-      armor: '/assets/armor_gold/armor_front.png',
-      shield: '/assets/armor_gold/shield.png',
-      dagger: '/assets/armor_gold/dagger_1.png',
-      boot: '/assets/armor_gold/boot_1.png'
+      armor: asset('armor_gold/armor_front.png'),
+      shield: asset('armor_gold/shield.png'),
+      dagger: asset('armor_gold/dagger_1.png'),
+      boot: asset('armor_gold/boot_1.png')
     }
   }
 };
@@ -113,7 +115,7 @@ export const STAGES: StageData[] = [
       id: 'relic-delivery',
       name: 'โล่สกัดพัสดุลวง',
       enName: 'Blue Aegis Shield',
-      image: '/assets/armor_blue/shield.png',
+      image: asset('armor_blue/shield.png'),
       attackName: 'คลื่นโล่สลายสายมิจ (Aegis Pulse)',
       accent: '#38BDF8'
     },
@@ -135,7 +137,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-1-1',
           name: 'ดาบตัดสายมิจ',
-          image: '/assets/boy/weapons/sword.png',
+          image: asset('boy/weapons/sword.png'),
           rarity: 'rare'
         }
       },
@@ -156,7 +158,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-1-2',
           name: 'ฝักกรองลิงก์ปลอม',
-          image: '/assets/boy/weapons/scabbard.png',
+          image: asset('boy/weapons/scabbard.png'),
           rarity: 'rare'
         }
       },
@@ -178,7 +180,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-1-3',
           name: 'รองเท้ากัน OTP รั่ว',
-          image: '/assets/armor_blue/boot_1.png',
+          image: asset('armor_blue/boot_1.png'),
           rarity: 'epic'
         }
       },
@@ -200,7 +202,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-1-4',
           name: 'โล่จิ๋วสกัดไลน์ปลอม',
-          image: '/assets/armor_blue/shield_small.png',
+          image: asset('armor_blue/shield_small.png'),
           rarity: 'epic'
         }
       }
@@ -221,7 +223,7 @@ export const STAGES: StageData[] = [
       id: 'relic-gacha',
       name: 'เกราะสกัดสุ่มโจร',
       enName: 'Silver Vaccine Armor',
-      image: '/assets/armor_silver/armor_front.png',
+      image: asset('armor_silver/armor_front.png'),
       attackName: 'เกราะสะท้อนกับดักรางวัล (Prism Guard)',
       accent: '#93C5FD'
     },
@@ -243,7 +245,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-2-1',
           name: 'มีดแสงสลายลิงก์ลวง',
-          image: '/assets/armor_blue/dagger_1.png',
+          image: asset('armor_blue/dagger_1.png'),
           rarity: 'rare'
         }
       },
@@ -264,7 +266,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-2-2',
           name: 'เกราะต้านรางวัลปลอม',
-          image: '/assets/armor_blue/armor_front.png',
+          image: asset('armor_blue/armor_front.png'),
           rarity: 'epic'
         }
       },
@@ -285,7 +287,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-2-3',
           name: 'สนับแข้งกรองข่าวลวง',
-          image: '/assets/armor_blue/pants_front.png',
+          image: asset('armor_blue/pants_front.png'),
           rarity: 'rare'
         }
       },
@@ -306,7 +308,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-2-4',
           name: 'กริชพิทักษ์ไอดีเกม',
-          image: '/assets/armor_silver/dagger_short.png',
+          image: asset('armor_silver/dagger_short.png'),
           rarity: 'epic'
         }
       }
@@ -327,7 +329,7 @@ export const STAGES: StageData[] = [
       id: 'relic-social',
       name: 'ดาบแสงสลายกลลวง',
       enName: 'Gold Truth Blade',
-      image: '/assets/armor_gold/dagger_1.png',
+      image: asset('armor_gold/dagger_1.png'),
       attackName: 'คมดาบเปิดโปงตัวปลอม (Truth Slash)',
       accent: '#E2E8F0'
     },
@@ -349,7 +351,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-3-1',
           name: 'โล่เงินเช็กตัวตนเพื่อน',
-          image: '/assets/armor_silver/shield.png',
+          image: asset('armor_silver/shield.png'),
           rarity: 'epic'
         }
       },
@@ -370,7 +372,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-3-2',
           name: 'ดาบเงินตัดแชร์ลูกโซ่',
-          image: '/assets/armor_silver/dagger_1.png',
+          image: asset('armor_silver/dagger_1.png'),
           rarity: 'epic'
         }
       },
@@ -391,7 +393,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-3-3',
           name: 'รองเท้าเงินเลี่ยงงานลวง',
-          image: '/assets/armor_silver/boot_1.png',
+          image: asset('armor_silver/boot_1.png'),
           rarity: 'rare'
         }
       },
@@ -412,7 +414,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-3-4',
           name: 'สนับขาต้านแอปเถื่อน',
-          image: '/assets/armor_silver/pants_front.png',
+          image: asset('armor_silver/pants_front.png'),
           rarity: 'epic'
         }
       }
@@ -432,7 +434,7 @@ export const STAGES: StageData[] = [
       id: 'relic-account',
       name: 'โล่ทองคำพิทักษ์บัญชี',
       enName: 'Golden Aegis Core',
-      image: '/assets/armor_gold/shield.png',
+      image: asset('armor_gold/shield.png'),
       attackName: 'มหาผนึกพิทักษ์บัญชี (Golden Seal)',
       accent: '#FBBF24'
     },
@@ -454,7 +456,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-4-1',
           name: 'รองเท้าทองคำกันบัญชีม้า',
-          image: '/assets/armor_gold/boot_1.png',
+          image: asset('armor_gold/boot_1.png'),
           rarity: 'epic'
         }
       },
@@ -475,7 +477,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-4-2',
           name: 'สนับเกราะกฎหมายไซเบอร์',
-          image: '/assets/armor_gold/pants_front.png',
+          image: asset('armor_gold/pants_front.png'),
           rarity: 'epic'
         }
       },
@@ -496,7 +498,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-4-3',
           name: 'ตราผนึกบัญชีส่วนตัว',
-          image: '/assets/armor_gold/shield_small.png',
+          image: asset('armor_gold/shield_small.png'),
           rarity: 'legendary'
         }
       },
@@ -517,7 +519,7 @@ export const STAGES: StageData[] = [
         dropItem: {
           id: 'drop-4-4',
           name: 'เกราะทองคำชีวมิติ',
-          image: '/assets/armor_gold/armor_front.png',
+          image: asset('armor_gold/armor_front.png'),
           rarity: 'legendary'
         }
       }
@@ -541,7 +543,7 @@ export const BOSS_DATA: BossData = {
       id: 'boss-w1',
       stageId: 'stage-1',
       relicName: 'โล่สกัดพัสดุลวง',
-      relicImage: '/assets/armor_blue/shield.png',
+      relicImage: asset('armor_blue/shield.png'),
       attackName: 'คลื่นโล่สลายสายมิจ',
       phaseLabel: 'ระลอกที่ 1 • กับดักพัสดุ + สารวัตรปลอม',
       prompt:
@@ -560,7 +562,7 @@ export const BOSS_DATA: BossData = {
       id: 'boss-w2',
       stageId: 'stage-2',
       relicName: 'เกราะสกัดสุ่มโจร',
-      relicImage: '/assets/armor_silver/armor_front.png',
+      relicImage: asset('armor_silver/armor_front.png'),
       attackName: 'เกราะสะท้อนกับดักรางวัล',
       phaseLabel: 'ระลอกที่ 2 • กล่องสุ่มแจกรางวัล & ดูดรหัสผ่าน',
       prompt:
@@ -579,7 +581,7 @@ export const BOSS_DATA: BossData = {
       id: 'boss-w3',
       stageId: 'stage-3',
       relicName: 'ดาบแสงสลายกลลวง',
-      relicImage: '/assets/armor_gold/dagger_1.png',
+      relicImage: asset('armor_gold/dagger_1.png'),
       attackName: 'คมดาบเปิดโปงตัวปลอม',
       phaseLabel: 'ระลอกที่ 3 • สวมรอยคนใกล้ตัว & หลอกลงทุน',
       prompt:
@@ -598,7 +600,7 @@ export const BOSS_DATA: BossData = {
       id: 'boss-w4',
       stageId: 'stage-4',
       relicName: 'โล่ทองคำพิทักษ์บัญชี',
-      relicImage: '/assets/armor_gold/shield.png',
+      relicImage: asset('armor_gold/shield.png'),
       attackName: 'มหาผนึกพิทักษ์บัญชี',
       phaseLabel: 'ระลอกสุดท้าย • ขบวนการบัญชีม้า & สแกนใบหน้า',
       prompt:
